@@ -47,4 +47,6 @@ The application uses a simple data model with meaningful identifiers:
    - Name
    - Grade level
 
-All data is stored in memory, which means data will be reset when the server restarts.
+All data is stored in `src/activities.json`. Changes made through signup and
+unregister endpoints are saved automatically and remain available after the
+server restarts.
